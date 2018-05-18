@@ -16,6 +16,6 @@ class Flowers{
     ownerList:[];//user-id
     status:'';
     progress:'';
-    words:[['content', ['time','userId']],['hi, '2017...']];
+    words:[['content', ['time','userId']],['hi', '2017...']];
 }
 ```
