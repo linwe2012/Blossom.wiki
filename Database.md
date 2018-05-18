@@ -19,3 +19,10 @@ class Flowers{
     words:[['content', ['time','userId']],['hi', '2017...']];
 }
 ```
+
+###Notes
+#####userId
+- if id < 0, he/she will be a debug user
+- id = 0 : Peolpe Afar
+#####pass
+it is optional
