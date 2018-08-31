@@ -49,3 +49,9 @@ pm.signin()
 
 
 ```
+
+### `signin()`
+
+- 用于取代 `wx.login`。
+
+
