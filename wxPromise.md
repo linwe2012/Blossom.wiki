@@ -6,7 +6,7 @@
 
 |paramaters|type|explain|must|note|
 |---|---|---|---|---|
-|`url`| String/Array|服务后端接口|Yes|当params有定义的时候url会被当做String, 否则url[0]是连接|
+|`url`| String/Array|服务后端接口|Yes|当params有定义的时候url会被当做String, 否则url[0]是后端接口, url[1]是数据|
 |`params`| object |携带的数据| No |当没有的时候，url会被当做数组|
 
 示例：
